@@ -133,7 +133,7 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 64px 0 0; }
   color: var(--ink);
   margin: 0;
 }
-.hero-grid .portrait-caption strong { font-style: normal; font-weight: 600; color: var(--accent); }
+.hero-grid .portrait-caption strong { font-weight: 600; color: var(--accent); }
 @media (max-width: 760px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-grid .portrait-col { grid-column: 1; grid-row: 1; max-width: 260px; width: 60%; }

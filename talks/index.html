@@ -300,6 +300,16 @@
   <tbody id="tk-tbody">
   <tr><td class="era-label" colspan="3">2026</td></tr>
 
+  <tr class="tk" id="neon-show" data-id="neon-show" data-kind="podcast"><td class="yr">2026</td><td class="glyph">◉</td><td class="evt">
+    <span class="name"><button class="titlebtn">Ex-Meta VP: ChatGPT Is Just the Trailer for What’s Coming Next</button></span><span class="tag">The Neon Show</span>
+    <span class="meta">Podcast · October 23, 2026 <span class="chev">›</span></span>
+  </td></tr>
+  <tr class="exp" data-for="neon-show" hidden><td colspan="3"><div class="exp-inner"><div class="exp-pad"></div><div class="exp-body">
+    <p class="exp-tldr">Why I left Meta to co-found Warp Sciences, what makes physical intelligence hard, and how AI could accelerate scientific discovery.</p>
+    <div class="embed-frame" data-yt="d78Buj5rWuA" data-start="3"></div>
+    <p class="exp-links"><a href="https://www.youtube.com/watch?v=d78Buj5rWuA&amp;t=3s" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
+  </div></div></td></tr>
+
   <tr class="tk" data-id="t12" data-kind="talk"><td class="yr">2026</td><td class="glyph">▶</td><td class="evt">
     <span class="name"><button class="titlebtn">Going beyond human-level perception</button></span><span class="tag">Machines Can Think · Abu Dhabi</span>
     <span class="meta">Keynote <span class="chev">›</span></span>
@@ -554,6 +564,7 @@
       const id = yt.dataset.yt;
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${id}?rel=0`;
+      if (yt.dataset.start) f.src += '&start=' + encodeURIComponent(yt.dataset.start);
       f.title = 'Video player';
       f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
       f.referrerPolicy = 'strict-origin-when-cross-origin';
