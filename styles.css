@@ -120,8 +120,11 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 64px 0 0; }
 }
 .hero p { max-width: 620px; margin: 0 0 14px; }
 
-.hero-grid { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; }
+.hero-grid { display: grid; grid-template-columns: 1fr 300px; gap: 10px 48px; align-items: start; }
 .hero-grid .hero-copy { grid-column: 1 / 2; grid-row: 1; order: 1; }
+.hero-grid .hero-copy > p:last-child { margin-bottom: 0; }
+.hero-grid .hero-bio { grid-column: 1 / -1; order: 3; }
+.hero-grid .hero-bio p { max-width: none; }
 .hero-grid .portrait-col { grid-column: 2 / 3; grid-row: 1; order: 2; display: flex; flex-direction: column; gap: 18px; }
 .hero-grid .portrait { aspect-ratio: 4/5; width: 100%; border-radius: 2px; overflow: hidden; }
 .hero-grid .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -135,7 +138,7 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 64px 0 0; }
 }
 .hero-grid .portrait-caption strong { font-weight: 600; color: var(--accent); }
 @media (max-width: 760px) {
-  .hero-grid { grid-template-columns: 1fr; }
+  .hero-grid { grid-template-columns: 1fr; row-gap: 14px; }
   .hero-grid .portrait-col { grid-column: 1; grid-row: 1; max-width: 260px; width: 60%; }
   .hero-grid .hero-copy { grid-column: 1; grid-row: 2; }
 }
